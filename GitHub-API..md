@@ -1,6 +1,6 @@
 ## Заголовки запроса:
 
-- 'Authorization': 'token <GitHub token>'
+- 'Authorization': 'token \<GitHub token>'
 
 # Запросы:
 
