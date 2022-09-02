@@ -44,9 +44,9 @@
     https://api.github.com/repos/{owner}/{repo}/pulls
 ```
 
-В поле state указан статус pull request'а.
+- В поле state указан статус pull request'а.
 
-В _links.commits лежит можно найти sha на последний коммит.
+- В commits_url лежит можно найти sha на последний коммит.
 
 7) Получение списка файлов с исходным кодом
 
