@@ -38,7 +38,15 @@
     https://api.github.com/repos/{owner}/{repo}/contents/{path}
 ```
 
-6) Получение списка файлов с исходным кодом
+6) Получение информации о pull requests.
+
+```
+    https://api.github.com/repos/{owner}/{repo}/pulls
+```
+
+В поле state указан статус pull request'а.
+
+7) Получение списка файлов с исходным кодом
 
 ```
     https://api.github.com/search/code
